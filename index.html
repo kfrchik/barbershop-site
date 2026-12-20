@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ИЗМЕНИТЬ: название и описание для поисковиков -->
+<title>Барбершоп «Латунь» — стрижки, борода, бритьё</title>
+<meta name="description" content="Барбершоп «Латунь»: мужские стрижки, уход за бородой, королевское бритьё. Цены, часы работы и онлайн-запись.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317222b'/%3E%3Crect x='13' y='4' width='6' height='24' fill='%23b08a3e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header__in">
+    <a class="logo" href="#top" aria-label="Латунь — на главную">Латунь<small>барбершоп</small></a>
+    <nav class="nav" aria-label="Разделы сайта">
+      <a href="#services">Услуги</a>
+      <a href="#works">Работы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="#booking">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ГЛАВНЫЙ ЭКРАН -->
+  <section class="hero">
+    <div class="pole" aria-hidden="true"></div>
+    <div class="wrap hero__in">
+      <p class="status" id="status" aria-live="polite">Проверяем часы работы…</p>
+      <h1>Стрижка, борода и бритьё без спешки</h1>
+      <p class="lead">Барбершоп «Латунь». Приходите по записи: мастер уделит каждому клиенту столько времени, сколько нужно.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#booking">Записаться онлайн</a>
+        <a class="btn btn-ghost" href="#services">Цены на услуги</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ И ЦЕНЫ. Чтобы изменить цену — правьте текст в <span class="price">.
+       Новые услуги в форме записи появятся сами. -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <h2>Услуги и цены</h2>
+      <ul class="menu">
+        <li><span class="name"><b>Мужская стрижка</b><small>45 минут, мытьё головы и укладка</small></span><span class="dots"></span><span class="price">1 500 ₽</span></li>
+        <li><span class="name"><b>Стрижка машинкой</b><small>30 минут, одна насадка</small></span><span class="dots"></span><span class="price">1 000 ₽</span></li>
+        <li><span class="name"><b>Моделирование бороды</b><small>30 минут, горячее полотенце</small></span><span class="dots"></span><span class="price">1 000 ₽</span></li>
+        <li><span class="name"><b>Стрижка и борода</b><small>1 час 15 минут</small></span><span class="dots"></span><span class="price">2 300 ₽</span></li>
+        <li><span class="name"><b>Королевское бритьё</b><small>40 минут, опасная бритва</small></span><span class="dots"></span><span class="price">1 400 ₽</span></li>
+        <li><span class="name"><b>Детская стрижка</b><small>30 минут, до 12 лет</small></span><span class="dots"></span><span class="price">900 ₽</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- РАБОТЫ. Чтобы заменить фото: положите файл в папку images и поправьте src. -->
+  <section class="section section--tint" id="works">
+    <div class="wrap">
+      <h2>Наши работы</h2>
+      <div class="gallery">
+        <img src="images/work-1.svg" alt="Пример работы мастера 1" width="800" height="1000" loading="lazy">
+        <img src="images/work-2.svg" alt="Пример работы мастера 2" width="800" height="1000" loading="lazy">
+        <img src="images/work-3.svg" alt="Пример работы мастера 3" width="800" height="1000" loading="lazy">
+        <img src="images/work-4.svg" alt="Пример работы мастера 4" width="800" height="1000" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ (заглушки: замените на настоящие с разрешения авторов) -->
+  <section class="section section--dark" id="reviews">
+    <div class="wrap">
+      <h2>Отзывы клиентов</h2>
+      <div class="reviews">
+        <figure class="review">
+          <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Пример отзыва. Записался на удобное время, подстригли аккуратно и без очереди. Приду ещё.</blockquote>
+          <figcaption>Имя К.</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Пример отзыва. Мастер заранее обсудил, какую форму бороды выбрать, и объяснил, как за ней ухаживать.</blockquote>
+          <figcaption>Имя А.</figcaption>
+        </figure>
+        <figure class="review">
+          <div class="stars" role="img" aria-label="Оценка 5 из 5">★★★★★</div>
+          <blockquote>Пример отзыва. Водил сына на первую стрижку: спокойно, терпеливо, ребёнку понравилось.</blockquote>
+          <figcaption>Имя Д.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАПИСЬ. Форма демонстрационная: данные никуда не отправляются. -->
+  <section class="section" id="booking">
+    <div class="wrap booking">
+      <div>
+        <h2>Запись на стрижку</h2>
+        <p>Выберите услугу, день и время. Мы позвоним и подтвердим запись.</p>
+        <p class="note">Если нужно срочно, позвоните: <a href="tel:+70000000000">+7 (000) 000-00-00</a> (номер-заглушка).</p>
+      </div>
+      <div class="panel">
+        <form id="form" novalidate>
+          <label>Ваше имя
+            <input name="name" type="text" autocomplete="given-name" required placeholder="Например, Иван">
+          </label>
+          <label>Телефон
+            <input name="phone" type="tel" autocomplete="tel" required inputmode="tel" placeholder="+7 000 000-00-00">
+          </label>
+          <label>Услуга
+            <select name="service" id="service" required></select>
+          </label>
+          <div class="row">
+            <label>Дата
+              <input name="date" id="date" type="date" required>
+            </label>
+            <label>Время
+              <select name="time" id="time" required><option value="">Сначала выберите дату</option></select>
+            </label>
+          </div>
+          <p class="error" id="error" role="alert" hidden></p>
+          <button class="btn btn-primary btn-block" type="submit">Отправить заявку</button>
+        </form>
+        <div id="done" hidden>
+          <h3>Заявка принята</h3>
+          <p id="summary"></p>
+          <p class="note">Это демонстрационная форма. На сайте клиента заявки будут приходить владельцу в мессенджер или на почту.</p>
+          <button class="btn btn-ghost-dark" type="button" id="again">Записать ещё</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ И ЧАСЫ. Чтобы изменить часы: правьте data-open / data-close и текст в <td>.
+       Выходной: data-open="" data-close="" и текст «Выходной». День недели: 1 = понедельник … 0 = воскресенье. -->
+  <section class="section section--tint" id="contacts">
+    <div class="wrap contacts">
+      <div>
+        <h2>Часы работы</h2>
+        <table class="hours"><tbody>
+          <tr data-day="1" data-open="10:00" data-close="21:00"><th scope="row">Понедельник</th><td>10:00–21:00</td></tr>
+          <tr data-day="2" data-open="10:00" data-close="21:00"><th scope="row">Вторник</th><td>10:00–21:00</td></tr>
+          <tr data-day="3" data-open="10:00" data-close="21:00"><th scope="row">Среда</th><td>10:00–21:00</td></tr>
+          <tr data-day="4" data-open="10:00" data-close="21:00"><th scope="row">Четверг</th><td>10:00–21:00</td></tr>
+          <tr data-day="5" data-open="10:00" data-close="21:00"><th scope="row">Пятница</th><td>10:00–21:00</td></tr>
+          <tr data-day="6" data-open="10:00" data-close="20:00"><th scope="row">Суббота</th><td>10:00–20:00</td></tr>
+          <tr data-day="0" data-open="11:00" data-close="18:00"><th scope="row">Воскресенье</th><td>11:00–18:00</td></tr>
+        </tbody></table>
+      </div>
+      <div>
+        <h2>Как нас найти</h2>
+        <address>
+          Примерск, ул. Образцовая, д. 0<br>
+          <span class="note">Адрес-заглушка, замените на настоящий</span><br><br>
+          <a href="tel:+70000000000">+7 (000) 000-00-00</a> <span class="note">(номер-заглушка)</span>
+        </address>
+        <!-- ИЗМЕНИТЬ: вместо этого блока можно вставить код карты (iframe) из Яндекс Карт или 2ГИС -->
+        <div class="map" role="img" aria-label="Здесь будет карта"><span>Здесь будет карта</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>© <span id="year">2026</span> Барбершоп «Латунь». Демонстрационный сайт: название, адрес, телефон и отзывы вымышлены.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
